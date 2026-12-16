@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 4,
-  "latest_version_name": "1.0.3",
+  "latest_version_code": 5,
+  "latest_version_name": "1.0.4",
   "force_update": true,
   "apk_url": "https://github.com/SufiyanSanderwale/Billing_POS_Releases/releases/latest/download/app-release.apk",
   "notes": "Bug fixes and performance improvements."
